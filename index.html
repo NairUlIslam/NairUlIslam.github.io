@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GeoStamp: GPS Map Camera</title>
+  <style>
+    :root { --bg: #09090b; --card: #131316; --border: rgba(255,255,255,0.1); --accent: #3b82f6; --text: #fafafa; --muted: #a1a1aa; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 56px 24px; }
+    .badge { display: inline-block; padding: 5px 12px; border-radius: 999px; background: rgba(59,130,246,0.16); color: #60a5fa; font-size: 13px; font-weight: 600; margin-bottom: 18px; }
+    h1 { font-size: 40px; line-height: 1.15; margin: 0 0 14px; }
+    p { color: var(--muted); font-size: 17px; margin: 0 0 24px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 32px 0; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 18px; }
+    .card h3 { margin: 0 0 6px; font-size: 16px; }
+    .card p { margin: 0; font-size: 14px; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    a.btn { text-decoration: none; padding: 11px 18px; border-radius: 10px; font-weight: 600; font-size: 14px; }
+    a.primary { background: var(--accent); color: #fff; }
+    a.secondary { background: var(--card); color: var(--text); border: 1px solid var(--border); }
+    footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">Android GPS Camera</span>
+    <h1>GeoStamp: GPS Map Camera</h1>
+    <p>Fast, clean, privacy-respecting photo &amp; live video GPS timestamp camera in 14 languages. Saves directly to your device's <code>DCIM/GeoStamp</code> folder.</p>
+    <div class="grid">
+      <div class="card"><h3>Live Photo &amp; Video Stamps</h3><p>High-DPI templates with map pin, full address, coordinates, and complete timezone.</p></div>
+      <div class="card"><h3>14 Languages + RTL</h3><p>Switch app language and geocoded address language independently with zero restart.</p></div>
+      <div class="card"><h3>Built for Speed</h3><p>Lightweight native CameraX engine with instant capture and swipeable gallery.</p></div>
+    </div>
+    <div class="links">
+      <a class="btn primary" href="/geostamp/privacy.html">Privacy Policy</a>
+      <a class="btn secondary" href="/geostamp/terms.html">Terms of Service</a>
+    </div>
+    <footer>&copy; 2026 GeoStamp Apps &middot; Contact: <a href="https://github.com/NairUlIslam" style="color:#60a5fa;">github.com/NairUlIslam</a></footer>
+  </div>
+</body>
+</html>
