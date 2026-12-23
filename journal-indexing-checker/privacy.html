@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Journal Indexing Checker</title>
+  <style>
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #09090b; color: #fafafa; line-height: 1.7; }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 48px 24px; }
+    h1 { font-size: 32px; margin-bottom: 6px; }
+    h2 { font-size: 20px; margin-top: 32px; color: #60a5fa; }
+    p, li { color: #d4d4d8; font-size: 15px; }
+    .meta { color: #a1a1aa; font-size: 14px; margin-bottom: 28px; }
+    a { color: #60a5fa; }
+    table { border-collapse: collapse; width: 100%; margin: 12px 0 20px; }
+    th, td { border: 1px solid #27272a; padding: 8px 10px; text-align: left; vertical-align: top; color: #d4d4d8; font-size: 14px; }
+    th { color: #fafafa; background: #18181b; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Privacy Policy</h1>
+    <p class="meta">Extension: <strong>Journal Indexing Checker</strong> &middot; Last updated December 24, 2026</p>
+
+    <p>Journal Indexing Checker identifies a journal from a title, ISSN, DOI, or bibliographic metadata on a page, then shows whether that journal appears in the bundled Scopus source list and in Web of Science. This policy covers the standard Chrome and Firefox builds. Those builds do not include advertising.</p>
+
+    <h2>Local operation</h2>
+    <p>The extension reads bibliographic metadata on web pages to identify journals and to show the on-page card and toolbar badge. It does not send page text, full page URLs, or browsing history to an analytics service. The bundled journal check works offline.</p>
+    <p>Live lookups are off until you turn them on in Settings. The extension stores your settings, an optional OpenAlex contact email, an optional Elsevier API key, and up to eight manually entered searches in local browser storage. Recent Clarivate responses and the latest result stay in session storage. Cached Clarivate results can be reused for five minutes. You can clear the optional email or key in Settings. Removing the extension clears its local and session records.</p>
+
+    <h2>Online checks</h2>
+    <p>If you enable online checks, the extension may look up a journal when a page identifies one, when you use the toolbar popup or context menu, or when you submit a search. It sends only the identifiers that lookup needs, over HTTPS, without cookies or a referrer.</p>
+    <table>
+      <thead><tr><th>Service</th><th>What is sent, and why</th></tr></thead>
+      <tbody>
+        <tr><td>Clarivate Master Journal List</td><td>Journal ISSN or title, to check Web of Science coverage</td></tr>
+        <tr><td>Crossref</td><td>Article DOI, to identify its journal</td></tr>
+        <tr><td>OpenAlex</td><td>Journal ISSN or title, or an article DOI. A saved contact email may accompany journal-source requests</td></tr>
+        <tr><td>DOAJ</td><td>Journal ISSN, to retrieve the open-access record</td></tr>
+        <tr><td>Elsevier</td><td>Journal ISSN and the API key you supply, for optional Scopus serial metrics</td></tr>
+      </tbody>
+    </table>
+    <p>Those services receive your connection IP address and handle the request under their own policies. You can turn online checks off and keep using the bundled records. A request that has already started may finish after you disable later requests. Firefox users can also revoke the add-on's optional data permissions in Firefox's add-on settings.</p>
+    <p>The developer does not receive journal searches, page contents, the optional email, or the Elsevier key. No analytics service is included.</p>
+
+    <h2>Advertising</h2>
+    <p>The standard Chrome build and the Firefox build do not request ads.</p>
+
+    <h2>Contact</h2>
+    <p>For privacy questions, open an issue at <a href="https://github.com/NairUlIslam/NairUlIslam.github.io/issues">github.com/NairUlIslam/NairUlIslam.github.io/issues</a>.</p>
+  </div>
+</body>
+</html>
